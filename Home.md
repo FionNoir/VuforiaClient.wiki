@@ -25,7 +25,7 @@ include('VuforiaClient.php)
 $client = new VuforiaClient();
 
 // add a target to database.
-$vuforiaTargetID = $client->addTarget('../content/images/','myimage.jpg);
+$vuforiaTargetID = $client->addTarget('../content/images/','myimage.jpg');
 
 // delete the target from database.
 $client->deleteTarget($vuforiaTargetID);
