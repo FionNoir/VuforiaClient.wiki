@@ -8,10 +8,11 @@ Copy the file VuforiaClient.php to your project.
 Change insert your access keys to your target database
 ```php
 <?php
-...
-const ACCESS_KEY = 'YOUR_TARGET_DATABASE_ACCESS_KEY';
-const SECRET_KEY = 'YOUR_TARGET_DATABASE_SECRET_KEY';
-...
+class VuforiaClient {
+   ...
+   const ACCESS_KEY = 'YOUR_TARGET_DATABASE_ACCESS_KEY';
+   const SECRET_KEY = 'YOUR_TARGET_DATABASE_SECRET_KEY';
+   ...
 ?>
 ```
 
@@ -22,7 +23,11 @@ Create a new client.
 include('VuforiaClient.php)
 
 $client = new VuforiaClient();
-$vuforiaTargetID = $client->addTarget($uploadPath,$name);
+
+// add a target to database.
+$vuforiaTargetID = $client->addTarget('../content/images/','myimage.jpg);
+
+// delete the target from database.
 $client->deleteTarget($vuforiaTargetID);
 
 ?>
