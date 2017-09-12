@@ -3,9 +3,9 @@
 **To use the VuforiaClient follow the steps below**
 
 ## Usage 
-Copy the file VuforiaClient.php to your project.
+1.) Copy the file VuforiaClient.php to your project.
 
-Change insert your access keys to your target database
+2.) Change your access keys to your target database
 ```php
 <?php
 class VuforiaClient {
@@ -16,7 +16,7 @@ class VuforiaClient {
 ?>
 ```
 
-Create a new client.
+3.) Create a new client.
 
 ```php
 <?php
