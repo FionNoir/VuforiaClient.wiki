@@ -3,7 +3,7 @@
 **To use the VuforiaClient follow the steps below**
 
 ## Usage 
-1.) Copy the file VuforiaClient.php to your project.
+1.) Copy the file vuforiaclient.php to your project.
 
 2.) Change your access keys to your target database
 ```php
@@ -20,7 +20,7 @@ class VuforiaClient {
 
 ```php
 <?php
-include('VuforiaClient.php)
+include('vuforiaclient.php)
 
 $client = new VuforiaClient();
 
