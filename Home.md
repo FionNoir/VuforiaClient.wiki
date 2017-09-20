@@ -37,15 +37,11 @@ $client->deleteTarget($vuforiaTargetID);
 
 Use the following code to create a timestamp
 ```php
-
 // for PHP lower v5.3 use.
 $dateTime = $date->format('U');
-
 ```
 
 instead of
 ```php
-
 $dateTime = $date->getTimestamp();
-
 ```   
